@@ -30476,7 +30476,28 @@
       "transliteration": "On-ko te-ill-ä kas-vis-vaih-toehto-ja",
       "category": "Restaurant",
       "generated_at": "2026-11-29T16:55:35.801608"
+    },
+    {
+      "english": "You speak Finnish really nicely.",
+      "finnish": "Puhut suomea tosi ihanasti.",
+      "transliteration": "PUhut SUomea TOsi IHAnasti.",
+      "category": "Compliments",
+      "generated_at": "2026-11-29T22:41:18.784222"
+    },
+    {
+      "english": "Your pronunciation is getting better fast.",
+      "finnish": "Ääntäminen paranee koko ajan.",
+      "transliteration": "AAnTAminen PARANee KOko AIkaan.",
+      "category": "Compliments",
+      "generated_at": "2026-11-29T22:41:18.784241"
+    },
+    {
+      "english": "That sounded natural to me.",
+      "finnish": "Tuosta tuli tosi luonnollinen fiilis.",
+      "transliteration": "TUOS-ta TULI tosi LUonnollinen fiilis.",
+      "category": "Compliments",
+      "generated_at": "2026-11-29T22:41:18.784244"
     }
   ],
-  "last_updated": "2026-11-29T16:55:35.801610"
+  "last_updated": "2026-11-29T22:41:18.784246"
 }
