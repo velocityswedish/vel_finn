@@ -30455,7 +30455,28 @@
       "transliteration": "Sano se ääneen, niin idea napsahtaa.",
       "category": "Creativity",
       "generated_at": "2026-11-29T07:24:50.996760"
+    },
+    {
+      "english": "Can I see the menu, please?",
+      "finnish": "Saanko menun, kiitos?",
+      "transliteration": "Saan-ko me-nun, kiitos",
+      "category": "Restaurant",
+      "generated_at": "2026-11-29T16:55:35.801590"
+    },
+    {
+      "english": "We have a table for two.",
+      "finnish": "Meillä on pöytä kahdelle.",
+      "transliteration": "Me-ill-ä on pöytä kah-del-le",
+      "category": "Restaurant",
+      "generated_at": "2026-11-29T16:55:35.801607"
+    },
+    {
+      "english": "Do you have vegetarian options?",
+      "finnish": "Onko teillä kasvisvaihtoehtoja?",
+      "transliteration": "On-ko te-ill-ä kas-vis-vaih-toehto-ja",
+      "category": "Restaurant",
+      "generated_at": "2026-11-29T16:55:35.801608"
     }
   ],
-  "last_updated": "2026-11-29T07:24:50.996762"
+  "last_updated": "2026-11-29T16:55:35.801610"
 }
