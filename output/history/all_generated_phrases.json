@@ -30497,7 +30497,28 @@
       "transliteration": "TUOS-ta TULI tosi LUonnollinen fiilis.",
       "category": "Compliments",
       "generated_at": "2026-11-29T22:41:18.784244"
+    },
+    {
+      "english": "Can you help me with this?",
+      "finnish": "Voitko auttaa minua tämän kanssa?",
+      "transliteration": "Voitko auttaa minua tämän kanssa",
+      "category": "Work",
+      "generated_at": "2026-11-30T08:18:32.588585"
+    },
+    {
+      "english": "I’m going to send it now.",
+      "finnish": "Lähetän sen nyt.",
+      "transliteration": "Lähetän sen nyt",
+      "category": "Work",
+      "generated_at": "2026-11-30T08:18:32.588602"
+    },
+    {
+      "english": "Let’s go through it together.",
+      "finnish": "Käydään tämä yhdessä läpi.",
+      "transliteration": "Käydään tämä yhdessä läpi",
+      "category": "Work",
+      "generated_at": "2026-11-30T08:18:32.588604"
     }
   ],
-  "last_updated": "2026-11-29T22:41:18.784246"
+  "last_updated": "2026-11-30T08:18:32.588606"
 }
