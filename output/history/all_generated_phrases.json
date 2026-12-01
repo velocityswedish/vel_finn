@@ -30560,7 +30560,28 @@
       "transliteration": "Kuuntele kerran, ja toista heti",
       "category": "Inspiration",
       "generated_at": "2026-12-01T06:51:10.773442"
+    },
+    {
+      "english": "Hi, where is the classroom?",
+      "finnish": "Hei, missä on luokka?",
+      "transliteration": "Hei, mis-sa on luok-ka?",
+      "category": "School",
+      "generated_at": "2026-12-01T16:04:40.373003"
+    },
+    {
+      "english": "I need help with this homework.",
+      "finnish": "Tarvitsen apua tästä läksystä.",
+      "transliteration": "Tar-vit-sen ai-vuu tästä läksys-tä.",
+      "category": "School",
+      "generated_at": "2026-12-01T16:04:40.373025"
+    },
+    {
+      "english": "Can you repeat that, please?",
+      "finnish": "Voitko toistaa tuon, kiitos?",
+      "transliteration": "Voi-tko tois-taa tuon, kiitos?",
+      "category": "School",
+      "generated_at": "2026-12-01T16:04:40.373027"
     }
   ],
-  "last_updated": "2026-12-01T06:51:10.773444"
+  "last_updated": "2026-12-01T16:04:40.373029"
 }
