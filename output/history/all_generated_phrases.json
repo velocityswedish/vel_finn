@@ -30581,7 +30581,28 @@
       "transliteration": "Voi-tko tois-taa tuon, kiitos?",
       "category": "School",
       "generated_at": "2026-12-01T16:04:40.373027"
+    },
+    {
+      "english": "Hi, how’s it going today?",
+      "finnish": "Hei, miten menee tänään?",
+      "transliteration": "Hei, miten menee tänään",
+      "category": "Small Talk",
+      "generated_at": "2026-12-02T05:45:15.351090"
+    },
+    {
+      "english": "Nice to see you again!",
+      "finnish": "Kiva nähdä sinut taas!",
+      "transliteration": "Kiva nähdä sinut taas",
+      "category": "Small Talk",
+      "generated_at": "2026-12-02T05:45:15.351102"
+    },
+    {
+      "english": "What have you been up to?",
+      "finnish": "Mitä oot puuhannut viime aikoina?",
+      "transliteration": "Mitä oot puuhannut viime aikoina",
+      "category": "Small Talk",
+      "generated_at": "2026-12-02T05:45:15.351104"
     }
   ],
-  "last_updated": "2026-12-01T16:04:40.373029"
+  "last_updated": "2026-12-02T05:45:15.351106"
 }
