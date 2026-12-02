@@ -30623,7 +30623,28 @@
       "transliteration": "Se tapahtui noin seitsemältä",
       "category": "Numbers",
       "generated_at": "2026-12-02T13:52:33.832090"
+    },
+    {
+      "english": "Thank you for this peaceful moment.",
+      "finnish": "Kiitos tästä rauhallisesta hetkestä.",
+      "transliteration": "Kii- si-os- ta rauh- halli ses- ta het- kestä",
+      "category": "Gratitude",
+      "generated_at": "2026-12-02T21:33:34.040026"
+    },
+    {
+      "english": "I’m grateful for your help today.",
+      "finnish": "Kiitos avustasi tänään, olen kiitollinen.",
+      "transliteration": "Ki-i tos avus-tasi tän-ään, olen kii-tol-li-nen",
+      "category": "Gratitude",
+      "generated_at": "2026-12-02T21:33:34.040053"
+    },
+    {
+      "english": "Thanks, I can rest now.",
+      "finnish": "Kiitos, saan nyt levätä.",
+      "transliteration": "Kii- tos, saan nyt le- vet- tä",
+      "category": "Gratitude",
+      "generated_at": "2026-12-02T21:33:34.040055"
     }
   ],
-  "last_updated": "2026-12-02T13:52:33.832093"
+  "last_updated": "2026-12-02T21:33:34.040057"
 }
