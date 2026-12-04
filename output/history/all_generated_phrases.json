@@ -30686,7 +30686,28 @@
       "transliteration": "Hidasta puhetta, rentoudu.",
       "category": "Balance",
       "generated_at": "2026-12-03T18:09:48.717887"
+    },
+    {
+      "english": "Hi, can I have a latte, please?",
+      "finnish": "Hei, saisinko yhden laten, kiitos?",
+      "transliteration": "Hei, saisinko yhden lätin, kiitos?",
+      "category": "Coffee Shop",
+      "generated_at": "2026-12-04T01:04:24.805631"
+    },
+    {
+      "english": "I’ll take the smallest size, please.",
+      "finnish": "Otan pienimmän koon, kiitos.",
+      "transliteration": "Otan pienimmän koon, kiitos.",
+      "category": "Coffee Shop",
+      "generated_at": "2026-12-04T01:04:24.805646"
+    },
+    {
+      "english": "Can I get it without sugar?",
+      "finnish": "Saako sen ilman sokeria?",
+      "transliteration": "Saako sen ilman sokeria?",
+      "category": "Coffee Shop",
+      "generated_at": "2026-12-04T01:04:24.805648"
     }
   ],
-  "last_updated": "2026-12-03T18:09:48.717889"
+  "last_updated": "2026-12-04T01:04:24.805649"
 }
