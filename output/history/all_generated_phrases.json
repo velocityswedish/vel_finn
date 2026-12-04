@@ -30707,7 +30707,28 @@
       "transliteration": "Saako sen ilman sokeria?",
       "category": "Coffee Shop",
       "generated_at": "2026-12-04T01:04:24.805648"
+    },
+    {
+      "english": "Is it going to rain today?",
+      "finnish": "Sataako tänään?",
+      "transliteration": "Saatako tänään?",
+      "category": "Weather",
+      "generated_at": "2026-12-04T16:56:59.383696"
+    },
+    {
+      "english": "The weather feels kind of cold.",
+      "finnish": "Tuntuu ihan kylmältä.",
+      "transliteration": "Tuntuu ihan kylmältä.",
+      "category": "Weather",
+      "generated_at": "2026-12-04T16:56:59.383709"
+    },
+    {
+      "english": "It's sunny, finally!",
+      "finnish": "Onpa vihdoin aurinkoista!",
+      "transliteration": "Onpa vihdoin aurinkoista!",
+      "category": "Weather",
+      "generated_at": "2026-12-04T16:56:59.383711"
     }
   ],
-  "last_updated": "2026-12-04T01:04:24.805649"
+  "last_updated": "2026-12-04T16:56:59.383713"
 }
