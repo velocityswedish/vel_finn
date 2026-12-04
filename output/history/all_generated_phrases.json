@@ -30728,7 +30728,28 @@
       "transliteration": "Onpa vihdoin aurinkoista!",
       "category": "Weather",
       "generated_at": "2026-12-04T16:56:59.383711"
+    },
+    {
+      "english": "My family is very kind, honestly.",
+      "finnish": "Mun perhe on tosi kiltti, rehellisesti.",
+      "transliteration": "Mun peHR-hah on tosi kiLTTi, reHELLlisesti",
+      "category": "Family",
+      "generated_at": "2026-12-04T23:15:06.704684"
+    },
+    {
+      "english": "We have dinner together on Sundays.",
+      "finnish": "Syödään yhdessä sunnuntaisin.",
+      "transliteration": "SYö-dään yhDES-sä sunNUN-tai-sin",
+      "category": "Family",
+      "generated_at": "2026-12-04T23:15:06.704697"
+    },
+    {
+      "english": "Mom is already waiting at home.",
+      "finnish": "Äiti odottaa jo kotona.",
+      "transliteration": "ÄI-ti odotTAA jo KO-to-na",
+      "category": "Family",
+      "generated_at": "2026-12-04T23:15:06.704699"
     }
   ],
-  "last_updated": "2026-12-04T16:56:59.383713"
+  "last_updated": "2026-12-04T23:15:06.704701"
 }
