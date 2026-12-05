@@ -30791,7 +30791,28 @@
       "transliteration": "Kell-o on kymmenen vai-lle seit-se-män",
       "category": "Time",
       "generated_at": "2026-12-05T17:09:04.586779"
+    },
+    {
+      "english": "Stay with me, just a little longer.",
+      "finnish": "Jää mun kanssa, vielä vähän aikaa.",
+      "transliteration": "Jää mun kanssaa, viel vähän aikaa.",
+      "category": "Love",
+      "generated_at": "2026-12-05T22:42:53.053591"
+    },
+    {
+      "english": "I’m calmer when you’re near.",
+      "finnish": "Mä rauhoitun, kun sä oot lähellä.",
+      "transliteration": "Mä rauhoitun, kun sä oot lähellä.",
+      "category": "Love",
+      "generated_at": "2026-12-05T22:42:53.053605"
+    },
+    {
+      "english": "Your eyes tell me everything.",
+      "finnish": "Sun katse kertoo kaiken.",
+      "transliteration": "Sun katse kertoo kaiken.",
+      "category": "Love",
+      "generated_at": "2026-12-05T22:42:53.053607"
     }
   ],
-  "last_updated": "2026-12-05T17:09:04.586780"
+  "last_updated": "2026-12-05T22:42:53.053609"
 }
