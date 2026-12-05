@@ -30770,7 +30770,28 @@
       "transliteration": "Otan happea, ja jatkan.",
       "category": "Perseverance",
       "generated_at": "2026-12-05T07:43:46.403482"
+    },
+    {
+      "english": "What time is it now?",
+      "finnish": "Paljonko kello on nyt?",
+      "transliteration": "Pal-jon-ko kell-o on nyt?",
+      "category": "Time",
+      "generated_at": "2026-12-05T17:09:04.586765"
+    },
+    {
+      "english": "It's ten past seven.",
+      "finnish": "Kello on varttia vaille kahdeksan.",
+      "transliteration": "Kell-o on vart-tia vai-le ka-hdek-san",
+      "category": "Time",
+      "generated_at": "2026-12-05T17:09:04.586777"
+    },
+    {
+      "english": "It's quarter to eight.",
+      "finnish": "Kello on kymmenen vaille seitsemän.",
+      "transliteration": "Kell-o on kymmenen vai-lle seit-se-män",
+      "category": "Time",
+      "generated_at": "2026-12-05T17:09:04.586779"
     }
   ],
-  "last_updated": "2026-12-05T07:43:46.403485"
+  "last_updated": "2026-12-05T17:09:04.586780"
 }
