@@ -30854,7 +30854,28 @@
       "transliteration": "Anteeksi myöhästyminen, liikenne oli tosi paha",
       "category": "Apologizing",
       "generated_at": "2026-12-06T17:03:26.654296"
+    },
+    {
+      "english": "I can do this, even today.",
+      "finnish": "Tämän minä pystyn tekemään, vaikka tänään.",
+      "transliteration": "Tämän minä pystyn tekemään, vaikka tänään.",
+      "category": "Confidence",
+      "generated_at": "2026-12-06T22:47:11.946390"
+    },
+    {
+      "english": "I pause, then I keep going.",
+      "finnish": "Pidän tauon, ja jatkan eteenpäin.",
+      "transliteration": "Pidän tauon, ja jatkan eteenpäin.",
+      "category": "Confidence",
+      "generated_at": "2026-12-06T22:47:11.946404"
+    },
+    {
+      "english": "I listen closely, and I try.",
+      "finnish": "Kuuntelen tarkasti, ja yritän.",
+      "transliteration": "Kuuntelen tarkasti, ja yritän.",
+      "category": "Confidence",
+      "generated_at": "2026-12-06T22:47:11.946406"
     }
   ],
-  "last_updated": "2026-12-06T17:03:26.654298"
+  "last_updated": "2026-12-06T22:47:11.946408"
 }
