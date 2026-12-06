@@ -30833,7 +30833,28 @@
       "transliteration": "Joon vettä, ja pää selkenee.",
       "category": "Joy",
       "generated_at": "2026-12-06T07:30:25.767920"
+    },
+    {
+      "english": "Sorry, my mistake, I misheard you.",
+      "finnish": "Anteeksi, mun moka, luulin väärin.",
+      "transliteration": "Anteeksi, mun moka, luulin väärin",
+      "category": "Apologizing",
+      "generated_at": "2026-12-06T17:03:26.654281"
+    },
+    {
+      "english": "I’m really sorry, I messed this up.",
+      "finnish": "Oikeesti pahoittelut, menin sähläämään.",
+      "transliteration": "Oikeesti pahoittelut, menin sähläämään",
+      "category": "Apologizing",
+      "generated_at": "2026-12-06T17:03:26.654295"
+    },
+    {
+      "english": "Sorry, I’m late, traffic was awful.",
+      "finnish": "Anteeksi myöhästyminen, liikenne oli tosi paha.",
+      "transliteration": "Anteeksi myöhästyminen, liikenne oli tosi paha",
+      "category": "Apologizing",
+      "generated_at": "2026-12-06T17:03:26.654296"
     }
   ],
-  "last_updated": "2026-12-06T07:30:25.767921"
+  "last_updated": "2026-12-06T17:03:26.654298"
 }
