@@ -30875,7 +30875,28 @@
       "transliteration": "Kuuntelen tarkasti, ja yritän.",
       "category": "Confidence",
       "generated_at": "2026-12-06T22:47:11.946406"
+    },
+    {
+      "english": "Today, I trust better things will come.",
+      "finnish": "Tänään luotan, että parempaa tulee.",
+      "transliteration": "Tänään luotan, että parempaa tulee.",
+      "category": "Hope",
+      "generated_at": "2026-12-07T08:05:20.852144"
+    },
+    {
+      "english": "I pause, then let hope carry me.",
+      "finnish": "Pysähdyn, ja annan toivon viedä.",
+      "transliteration": "Pysähdyn, ja annan toivon viedä.",
+      "category": "Hope",
+      "generated_at": "2026-12-07T08:05:20.852156"
+    },
+    {
+      "english": "Even on bad days, I still hope.",
+      "finnish": "Vaikka menee huonosti, toivon silti.",
+      "transliteration": "Vaikka menee huonosti, toivon silti.",
+      "category": "Hope",
+      "generated_at": "2026-12-07T08:05:20.852158"
     }
   ],
-  "last_updated": "2026-12-06T22:47:11.946408"
+  "last_updated": "2026-12-07T08:05:20.852161"
 }
