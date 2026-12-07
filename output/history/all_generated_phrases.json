@@ -30896,7 +30896,28 @@
       "transliteration": "Vaikka menee huonosti, toivon silti.",
       "category": "Hope",
       "generated_at": "2026-12-07T08:05:20.852158"
+    },
+    {
+      "english": "Breathe in, and relax your belly.",
+      "finnish": "Hengitä sisään, rentouta vatsaa.",
+      "transliteration": "HenGitä sisään, rentouta vatsa-a",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-07T22:21:55.073790"
+    },
+    {
+      "english": "Let your gaze rest on something.",
+      "finnish": "Anna katseen levätä yhdessä kohdassa.",
+      "transliteration": "Anna katseen levätä yhes kohdas-sa",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-07T22:21:55.073803"
+    },
+    {
+      "english": "Notice how your hands feel right now.",
+      "finnish": "Huomaa, miltä kädet tuntuu nyt.",
+      "transliteration": "Huomaa, miltä kädet tuntuu nyt",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-07T22:21:55.073804"
     }
   ],
-  "last_updated": "2026-12-07T08:05:20.852161"
+  "last_updated": "2026-12-07T22:21:55.073806"
 }
