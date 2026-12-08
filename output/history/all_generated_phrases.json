@@ -30938,7 +30938,28 @@
       "transliteration": "Liikuta kroppaa, huolet pienenee.",
       "category": "Wisdom",
       "generated_at": "2026-12-08T05:01:36.840127"
+    },
+    {
+      "english": "Text me, I’ll be there soon.",
+      "finnish": "Laita viesti, olen pian siinä.",
+      "transliteration": "Laita viesti, olen pian siinä.",
+      "category": "Friendship",
+      "generated_at": "2026-12-08T10:56:47.968424"
+    },
+    {
+      "english": "Your call turns my mood around.",
+      "finnish": "Puhelusi kääntää mun fiiliksen.",
+      "transliteration": "Puhelusi kääntää mun fiiliksen.",
+      "category": "Friendship",
+      "generated_at": "2026-12-08T10:56:47.968438"
+    },
+    {
+      "english": "We can talk, no judging.",
+      "finnish": "Me voidaan jutella, ei tuomita.",
+      "transliteration": "Me voidaan jutella, ei tuomita.",
+      "category": "Friendship",
+      "generated_at": "2026-12-08T10:56:47.968440"
     }
   ],
-  "last_updated": "2026-12-08T05:01:36.840129"
+  "last_updated": "2026-12-08T10:56:47.968442"
 }
