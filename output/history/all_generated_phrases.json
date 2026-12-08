@@ -30959,7 +30959,28 @@
       "transliteration": "Me voidaan jutella, ei tuomita.",
       "category": "Friendship",
       "generated_at": "2026-12-08T10:56:47.968440"
+    },
+    {
+      "english": "Hi, how much is this?",
+      "finnish": "Hei, paljonko tämä maksaa?",
+      "transliteration": "Hei, paljonko tämä maksaa?",
+      "category": "Travel",
+      "generated_at": "2026-12-08T20:21:27.602098"
+    },
+    {
+      "english": "Where is the nearest bus stop?",
+      "finnish": "Missä on lähin bussipysäkki?",
+      "transliteration": "Missä on lähin bussipysäkki?",
+      "category": "Travel",
+      "generated_at": "2026-12-08T20:21:27.602113"
+    },
+    {
+      "english": "One ticket, please.",
+      "finnish": "Yksi lippu, kiitos.",
+      "transliteration": "Yksi lippu, kiitos.",
+      "category": "Travel",
+      "generated_at": "2026-12-08T20:21:27.602115"
     }
   ],
-  "last_updated": "2026-12-08T10:56:47.968442"
+  "last_updated": "2026-12-08T20:21:27.602117"
 }
