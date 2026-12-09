@@ -31022,7 +31022,28 @@
       "transliteration": "Se tekee minut vihaiseksi",
       "category": "Emotions",
       "generated_at": "2026-12-09T11:18:30.784455"
+    },
+    {
+      "english": "Hi, we’d like to order now.",
+      "finnish": "Hei, haluaisimme tehdä tilauksen nyt.",
+      "transliteration": "Hei, haluaisimme tehdä tilauksen nyt.",
+      "category": "Restaurant",
+      "generated_at": "2026-12-09T23:25:39.216398"
+    },
+    {
+      "english": "Could we have the bill, please?",
+      "finnish": "Saataisiinko lasku, kiitos?",
+      "transliteration": "Saattaisiko lasku, kiitos?",
+      "category": "Restaurant",
+      "generated_at": "2026-12-09T23:25:39.216410"
+    },
+    {
+      "english": "What do you recommend today?",
+      "finnish": "Mitä suosittelet tänään?",
+      "transliteration": "Mitä suosittelet tänään?",
+      "category": "Restaurant",
+      "generated_at": "2026-12-09T23:25:39.216412"
     }
   ],
-  "last_updated": "2026-12-09T11:18:30.784456"
+  "last_updated": "2026-12-09T23:25:39.216414"
 }
