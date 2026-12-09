@@ -31001,7 +31001,28 @@
       "transliteration": "Harjoittelen tänään, vaikka menisi vähän pieleen.",
       "category": "Purpose",
       "generated_at": "2026-12-09T01:51:21.175456"
+    },
+    {
+      "english": "I'm happy for you.",
+      "finnish": "Olen iloinen puolestasi.",
+      "transliteration": "Olen iloinen puolestasi",
+      "category": "Emotions",
+      "generated_at": "2026-12-09T11:18:30.784434"
+    },
+    {
+      "english": "I feel nervous right now.",
+      "finnish": "Minua jännittää nyt.",
+      "transliteration": "Minua jännittää nyt",
+      "category": "Emotions",
+      "generated_at": "2026-12-09T11:18:30.784452"
+    },
+    {
+      "english": "That makes me angry.",
+      "finnish": "Se tekee minut vihaiseksi.",
+      "transliteration": "Se tekee minut vihaiseksi",
+      "category": "Emotions",
+      "generated_at": "2026-12-09T11:18:30.784455"
     }
   ],
-  "last_updated": "2026-12-09T01:51:21.175458"
+  "last_updated": "2026-12-09T11:18:30.784456"
 }
