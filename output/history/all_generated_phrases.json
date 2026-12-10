@@ -31064,7 +31064,28 @@
       "transliteration": "Hei, mitä kuuluu?",
       "category": "Greetings",
       "generated_at": "2026-12-10T06:16:34.541569"
+    },
+    {
+      "english": "Take a breath, and go anyway.",
+      "finnish": "Hengitä, ja mene silti.",
+      "transliteration": "Henkiötä, ja mene silti.",
+      "category": "Courage",
+      "generated_at": "2026-12-10T14:30:08.591111"
+    },
+    {
+      "english": "Say what you mean, gently.",
+      "finnish": "Sano se, mitä tarkoitat, rauhassa.",
+      "transliteration": "Sano se, mitä tarkoitat, rauhassa.",
+      "category": "Courage",
+      "generated_at": "2026-12-10T14:30:08.591126"
+    },
+    {
+      "english": "I’ll try, even if I’m unsure.",
+      "finnish": "Kokeilen, vaikka olen epävarma.",
+      "transliteration": "Kokeilen, vaikka olen epavarma.",
+      "category": "Courage",
+      "generated_at": "2026-12-10T14:30:08.591128"
     }
   ],
-  "last_updated": "2026-12-10T06:16:34.541571"
+  "last_updated": "2026-12-10T14:30:08.591130"
 }
