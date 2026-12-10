@@ -31043,7 +31043,28 @@
       "transliteration": "Mitä suosittelet tänään?",
       "category": "Restaurant",
       "generated_at": "2026-12-09T23:25:39.216412"
+    },
+    {
+      "english": "Hi there, how’s it going today?",
+      "finnish": "Moi, miten menee tänään?",
+      "transliteration": "Moi, miten menee tänään?",
+      "category": "Greetings",
+      "generated_at": "2026-12-10T06:16:34.541554"
+    },
+    {
+      "english": "Hello! Good to see you.",
+      "finnish": "Hei! Kiva nähdä sinut.",
+      "transliteration": "Hei! Kiva nähdä sinut",
+      "category": "Greetings",
+      "generated_at": "2026-12-10T06:16:34.541567"
+    },
+    {
+      "english": "Hey, what’s up?",
+      "finnish": "Hei, mitä kuuluu?",
+      "transliteration": "Hei, mitä kuuluu?",
+      "category": "Greetings",
+      "generated_at": "2026-12-10T06:16:34.541569"
     }
   ],
-  "last_updated": "2026-12-09T23:25:39.216414"
+  "last_updated": "2026-12-10T06:16:34.541571"
 }
