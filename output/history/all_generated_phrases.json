@@ -31127,7 +31127,28 @@
       "transliteration": "Haluatko apua, kysy vain.",
       "category": "Kindness",
       "generated_at": "2026-12-11T08:05:24.809350"
+    },
+    {
+      "english": "You make Finnish sound easy to me.",
+      "finnish": "Teet suomesta minulle helpon kuuloista.",
+      "transliteration": "Teet suomesta minulle helpon kuuloista",
+      "category": "Compliments",
+      "generated_at": "2026-12-11T15:03:43.420854"
+    },
+    {
+      "english": "You’re getting smoother every time you speak.",
+      "finnish": "Puheesi sujuu koko ajan paremmin.",
+      "transliteration": "Puheesi sujuu koko ajan paremmin",
+      "category": "Compliments",
+      "generated_at": "2026-12-11T15:03:43.420869"
+    },
+    {
+      "english": "That was a really smart choice of words.",
+      "finnish": "Hyvä valinta sanoissa, todella.",
+      "transliteration": "Hyvä valinta sanoissa, todella",
+      "category": "Compliments",
+      "generated_at": "2026-12-11T15:03:43.420870"
     }
   ],
-  "last_updated": "2026-12-11T08:05:24.809352"
+  "last_updated": "2026-12-11T15:03:43.420873"
 }
