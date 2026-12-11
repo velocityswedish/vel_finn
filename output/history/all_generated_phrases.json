@@ -31085,7 +31085,28 @@
       "transliteration": "Kokeilen, vaikka olen epavarma.",
       "category": "Courage",
       "generated_at": "2026-12-10T14:30:08.591128"
+    },
+    {
+      "english": "Pick one word, then keep going.",
+      "finnish": "Valitse yksi sana, jatka vain.",
+      "transliteration": "VA-lit-se yk-si sa-na, jat-ka vain.",
+      "category": "Success",
+      "generated_at": "2026-12-11T01:30:23.587893"
+    },
+    {
+      "english": "Breathe out, and start right now.",
+      "finnish": "Päästä ulos, ja aloita heti.",
+      "transliteration": "PÄÄ-stä u-los, ja aloi-ta heti.",
+      "category": "Success",
+      "generated_at": "2026-12-11T01:30:23.587905"
+    },
+    {
+      "english": "Say it once, nice and slow.",
+      "finnish": "Sano kerran, rauhassa vain.",
+      "transliteration": "Sa-no ker-ran, rau-has-sa vain.",
+      "category": "Success",
+      "generated_at": "2026-12-11T01:30:23.587907"
     }
   ],
-  "last_updated": "2026-12-10T14:30:08.591130"
+  "last_updated": "2026-12-11T01:30:23.587909"
 }
