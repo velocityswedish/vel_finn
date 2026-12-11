@@ -31106,7 +31106,28 @@
       "transliteration": "Sa-no ker-ran, rau-has-sa vain.",
       "category": "Success",
       "generated_at": "2026-12-11T01:30:23.587907"
+    },
+    {
+      "english": "Excuse me, go ahead first.",
+      "finnish": "Anteeksi, sinä ensin.",
+      "transliteration": "Antaeksi, sinä ensin.",
+      "category": "Kindness",
+      "generated_at": "2026-12-11T08:05:24.809332"
+    },
+    {
+      "english": "Here, you can have this.",
+      "finnish": "Tässä, ota tämä.",
+      "transliteration": "Tässä, ota tämä.",
+      "category": "Kindness",
+      "generated_at": "2026-12-11T08:05:24.809348"
+    },
+    {
+      "english": "Do you want help, just ask?",
+      "finnish": "Haluatko apua, kysy vain.",
+      "transliteration": "Haluatko apua, kysy vain.",
+      "category": "Kindness",
+      "generated_at": "2026-12-11T08:05:24.809350"
     }
   ],
-  "last_updated": "2026-12-11T01:30:23.587909"
+  "last_updated": "2026-12-11T08:05:24.809352"
 }
