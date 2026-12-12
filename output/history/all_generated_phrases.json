@@ -31190,7 +31190,28 @@
       "transliteration": "Lä-he-tä mi-nul-le se uu-sin tie-dos-to",
       "category": "Work",
       "generated_at": "2026-12-12T08:13:25.839132"
+    },
+    {
+      "english": "Hey, what’s new with you lately?",
+      "finnish": "Hei, mitä sinulle kuuluu viime aikoina?",
+      "transliteration": "Hei, mit-tä si-nul-le kuu-luu vii-me ai-ko-i-na?",
+      "category": "Small Talk",
+      "generated_at": "2026-12-12T14:47:04.588133"
+    },
+    {
+      "english": "Good morning, how did your day start?",
+      "finnish": "Huomenta, miten päiväsi lähti käyntiin?",
+      "transliteration": "Huu-men-ta, mi-ten päi-vä-si läh-ti kään-tiin?",
+      "category": "Small Talk",
+      "generated_at": "2026-12-12T14:47:04.588146"
+    },
+    {
+      "english": "How’s the weather treating you today?",
+      "finnish": "Minkälainen sää tänään on, miten menee?",
+      "transliteration": "Min-kä-lai-nen sää tänään on, mi-ten me-nee?",
+      "category": "Small Talk",
+      "generated_at": "2026-12-12T14:47:04.588147"
     }
   ],
-  "last_updated": "2026-12-12T08:13:25.839134"
+  "last_updated": "2026-12-12T14:47:04.588150"
 }
