@@ -31169,7 +31169,28 @@
       "transliteration": "Valitsen rauhan, enkä jää vihaksi",
       "category": "Forgiveness",
       "generated_at": "2026-12-12T01:29:01.053685"
+    },
+    {
+      "english": "Could you take a look at this?",
+      "finnish": "Voitko katsoa tätä, kiitos.",
+      "transliteration": "Voit-ko kat-soa tä-tä, kii-tos",
+      "category": "Work",
+      "generated_at": "2026-12-12T08:13:25.839115"
+    },
+    {
+      "english": "When do we have the deadline?",
+      "finnish": "Mikä on deadline, milloin se on?",
+      "transliteration": "Mi-kä on dei-dliin, mil-loin se on",
+      "category": "Work",
+      "generated_at": "2026-12-12T08:13:25.839130"
+    },
+    {
+      "english": "Please send me the updated file.",
+      "finnish": "Lähetä minulle se uusin tiedosto.",
+      "transliteration": "Lä-he-tä mi-nul-le se uu-sin tie-dos-to",
+      "category": "Work",
+      "generated_at": "2026-12-12T08:13:25.839132"
     }
   ],
-  "last_updated": "2026-12-12T01:29:01.053687"
+  "last_updated": "2026-12-12T08:13:25.839134"
 }
