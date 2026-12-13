@@ -31274,7 +31274,28 @@
       "transliteration": "Sano se nopeasti, sitten uudestaan.",
       "category": "Creativity",
       "generated_at": "2026-12-13T13:27:38.661885"
+    },
+    {
+      "english": "I feel a bit under the weather today.",
+      "finnish": "Tänään voin vähän huonosti.",
+      "transliteration": "Tänään voin vähän huonosti",
+      "category": "Health",
+      "generated_at": "2026-12-13T23:44:58.543911"
+    },
+    {
+      "english": "I have a mild headache right now.",
+      "finnish": "Minulla on nyt vähän päänsärkyä.",
+      "transliteration": "Minulla on nyt vähän päänsärkyä",
+      "category": "Health",
+      "generated_at": "2026-12-13T23:44:58.543937"
+    },
+    {
+      "english": "My throat is sore, I think.",
+      "finnish": "Kurkkuni on kipeä, kai.",
+      "transliteration": "Kurkkuni on kipeä, kai",
+      "category": "Health",
+      "generated_at": "2026-12-13T23:44:58.543939"
     }
   ],
-  "last_updated": "2026-12-13T13:27:38.661888"
+  "last_updated": "2026-12-13T23:44:58.543941"
 }
