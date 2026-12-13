@@ -31211,7 +31211,28 @@
       "transliteration": "Min-kä-lai-nen sää tänään on, mi-ten me-nee?",
       "category": "Small Talk",
       "generated_at": "2026-12-12T14:47:04.588147"
+    },
+    {
+      "english": "Go ahead, I’m ready now.",
+      "finnish": "Tule vaan, oon valmis nyt.",
+      "transliteration": "Tule vaan, oon valmis nyt.",
+      "category": "Directions",
+      "generated_at": "2026-12-13T00:00:43.370136"
+    },
+    {
+      "english": "Come in, don’t stand in the doorway.",
+      "finnish": "Tule sisään, älä jää ovelle.",
+      "transliteration": "Tule sisään, älä jää ovelle.",
+      "category": "Directions",
+      "generated_at": "2026-12-13T00:00:43.370149"
+    },
+    {
+      "english": "Turn left at the first corner.",
+      "finnish": "Käänny vasemmalle heti ensimmäisestä kulmasta.",
+      "transliteration": "Käänny vasemmalle heti ensimmäisestä kulmasta.",
+      "category": "Directions",
+      "generated_at": "2026-12-13T00:00:43.370151"
     }
   ],
-  "last_updated": "2026-12-12T14:47:04.588150"
+  "last_updated": "2026-12-13T00:00:43.370153"
 }
