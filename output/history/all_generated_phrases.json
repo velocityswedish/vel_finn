@@ -31232,7 +31232,28 @@
       "transliteration": "Käänny vasemmalle heti ensimmäisestä kulmasta.",
       "category": "Directions",
       "generated_at": "2026-12-13T00:00:43.370151"
+    },
+    {
+      "english": "Just wait, it’ll sort itself out.",
+      "finnish": "Odota vain, kyllä se järjestyy.",
+      "transliteration": "Odot-a vain, kylla se jaer-jestyy.",
+      "category": "Patience",
+      "generated_at": "2026-12-13T06:25:49.590159"
+    },
+    {
+      "english": "Stay cool, don’t force anything.",
+      "finnish": "Pidä pää kylmänä, älä pakota.",
+      "transliteration": "Pida pa-a kylma-na, ala pako-ta.",
+      "category": "Patience",
+      "generated_at": "2026-12-13T06:25:49.590175"
+    },
+    {
+      "english": "Let it take its time.",
+      "finnish": "Anna sen kestää omaan tahtiin.",
+      "transliteration": "Anna sen kestaa omaan tahtiin.",
+      "category": "Patience",
+      "generated_at": "2026-12-13T06:25:49.590176"
     }
   ],
-  "last_updated": "2026-12-13T00:00:43.370153"
+  "last_updated": "2026-12-13T06:25:49.590178"
 }
