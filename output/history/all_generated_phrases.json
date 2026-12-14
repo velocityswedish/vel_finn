@@ -31295,7 +31295,28 @@
       "transliteration": "Kurkkuni on kipeä, kai",
       "category": "Health",
       "generated_at": "2026-12-13T23:44:58.543939"
+    },
+    {
+      "english": "Nice to meet you, I’m new here.",
+      "finnish": "Mukava tutustua, olen täällä uusi.",
+      "transliteration": "Mukava tutustua, olen täällä uusi.",
+      "category": "Introductions",
+      "generated_at": "2026-12-14T14:01:05.830411"
+    },
+    {
+      "english": "Sorry, I’m a bit lost.",
+      "finnish": "Anteeksi, olen vähän eksyksissä.",
+      "transliteration": "Anteeksi, olen vähän eksyksissä.",
+      "category": "Introductions",
+      "generated_at": "2026-12-14T14:01:05.830426"
+    },
+    {
+      "english": "Can you help me, please?",
+      "finnish": "Osaatko auttaa minua, kiitos?",
+      "transliteration": "Osaatko auttaa minua, kiitos?",
+      "category": "Introductions",
+      "generated_at": "2026-12-14T14:01:05.830427"
     }
   ],
-  "last_updated": "2026-12-13T23:44:58.543941"
+  "last_updated": "2026-12-14T14:01:05.830428"
 }
