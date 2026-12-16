@@ -31421,7 +31421,28 @@
       "transliteration": "Rentouta leuka, anna sen mennä.",
       "category": "Balance",
       "generated_at": "2026-12-16T07:43:15.044333"
+    },
+    {
+      "english": "Breathe in, and hope will follow.",
+      "finnish": "Hengitä sisään, ja toivo tulee mukaan.",
+      "transliteration": "Hengitä sisään, ja toivo tulee mukaan",
+      "category": "Hope",
+      "generated_at": "2026-12-16T11:44:58.579628"
+    },
+    {
+      "english": "I text you hope, and mean it.",
+      "finnish": "Laitan viestiin toivoa, ja tarkoitan sen.",
+      "transliteration": "Laitan viestiin toivoa, ja tarkoitan sen",
+      "category": "Hope",
+      "generated_at": "2026-12-16T11:44:58.579641"
+    },
+    {
+      "english": "Even when tired, I keep hoping.",
+      "finnish": "Vaikka väsyttää, mä silti toivon.",
+      "transliteration": "Vaikka väsyttää, mä silti toivon",
+      "category": "Hope",
+      "generated_at": "2026-12-16T11:44:58.579643"
     }
   ],
-  "last_updated": "2026-12-16T07:43:15.044334"
+  "last_updated": "2026-12-16T11:44:58.579645"
 }
