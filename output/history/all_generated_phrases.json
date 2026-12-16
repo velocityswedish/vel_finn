@@ -31379,7 +31379,28 @@
       "transliteration": "Harjoittele yksi kyllä tai ei.",
       "category": "Growth",
       "generated_at": "2026-12-15T19:32:31.437553"
+    },
+    {
+      "english": "I’m thankful for you, today.",
+      "finnish": "Olen sinulle kiitollinen, tänään.",
+      "transliteration": "Olen sulle kiitollinen, tänään",
+      "category": "Gratitude",
+      "generated_at": "2026-12-16T03:42:33.267400"
+    },
+    {
+      "english": "Thanks for checking in on me.",
+      "finnish": "Kiitos, kun kysyit kuulumisia.",
+      "transliteration": "Kiitos, kun kysyit kuulumisia",
+      "category": "Gratitude",
+      "generated_at": "2026-12-16T03:42:33.267414"
+    },
+    {
+      "english": "I feel grateful for this quiet pause.",
+      "finnish": "Olen kiitollinen tästä rauhallisesta hetkestä.",
+      "transliteration": "Olen kiitollinen tästä rauhallisesta hetkestä",
+      "category": "Gratitude",
+      "generated_at": "2026-12-16T03:42:33.267419"
     }
   ],
-  "last_updated": "2026-12-15T19:32:31.437555"
+  "last_updated": "2026-12-16T03:42:33.267421"
 }
