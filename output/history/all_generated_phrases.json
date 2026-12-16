@@ -31463,7 +31463,28 @@
       "transliteration": "Tartu kunnolla, hengitä rauhassa.",
       "category": "Strength",
       "generated_at": "2026-12-16T19:03:51.639644"
+    },
+    {
+      "english": "I’d like something sweet, please.",
+      "finnish": "Haluaisin jotain makeaa, kiitos.",
+      "transliteration": "Haluaisin jotain makeaa, kiitos",
+      "category": "Food",
+      "generated_at": "2026-12-16T23:02:58.292927"
+    },
+    {
+      "english": "Can we grab a quick snack?",
+      "finnish": "Otetaanko nopeat välipalat?",
+      "transliteration": "Otetaanko nopeat välipalat",
+      "category": "Food",
+      "generated_at": "2026-12-16T23:02:58.292942"
+    },
+    {
+      "english": "This stew smells amazing.",
+      "finnish": "Tämä padan tuoksu on ihana.",
+      "transliteration": "Tämä padan tuoksu on ihana",
+      "category": "Food",
+      "generated_at": "2026-12-16T23:02:58.292943"
     }
   ],
-  "last_updated": "2026-12-16T19:03:51.639646"
+  "last_updated": "2026-12-16T23:02:58.292944"
 }
