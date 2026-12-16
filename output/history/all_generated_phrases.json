@@ -31442,7 +31442,28 @@
       "transliteration": "Vaikka väsyttää, mä silti toivon",
       "category": "Hope",
       "generated_at": "2026-12-16T11:44:58.579643"
+    },
+    {
+      "english": "Raskaskin päivä, liiku vain eteenpäin.",
+      "finnish": "Vaikka on raskasta, mene vain eteenpäin.",
+      "transliteration": "Vaikka on raskasta, mene vain eteenpäin.",
+      "category": "Strength",
+      "generated_at": "2026-12-16T19:03:51.639629"
+    },
+    {
+      "english": "Pidä tauko, jatka vasta sitten.",
+      "finnish": "Ota pieni tauko, jatka sitten.",
+      "transliteration": "Ota pieni tauko, jatka sitten.",
+      "category": "Strength",
+      "generated_at": "2026-12-16T19:03:51.639643"
+    },
+    {
+      "english": "Purista kahvasta, hengitä rauhassa.",
+      "finnish": "Tartu kunnolla, hengitä rauhassa.",
+      "transliteration": "Tartu kunnolla, hengitä rauhassa.",
+      "category": "Strength",
+      "generated_at": "2026-12-16T19:03:51.639644"
     }
   ],
-  "last_updated": "2026-12-16T11:44:58.579645"
+  "last_updated": "2026-12-16T19:03:51.639646"
 }
