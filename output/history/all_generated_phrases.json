@@ -31484,7 +31484,28 @@
       "transliteration": "Tämä padan tuoksu on ihana",
       "category": "Food",
       "generated_at": "2026-12-16T23:02:58.292943"
+    },
+    {
+      "english": "My parents live close by, actually.",
+      "finnish": "Vanhempani asuvat ihan lähellä, oikeasti.",
+      "transliteration": "Vanhempani asuvat ihan lähellä, oikeasti.",
+      "category": "Family",
+      "generated_at": "2026-12-17T05:50:33.300354"
+    },
+    {
+      "english": "Today, we help each other at home.",
+      "finnish": "Tänään autetaan toisiamme kotona.",
+      "transliteration": "Tänään autetaan toisiamme kotona.",
+      "category": "Family",
+      "generated_at": "2026-12-17T05:50:33.300369"
+    },
+    {
+      "english": "Dad is fixing something in the garage.",
+      "finnish": "Isä säätää jotain autotallissa.",
+      "transliteration": "Isä säätää jotain autotallissa.",
+      "category": "Family",
+      "generated_at": "2026-12-17T05:50:33.300371"
     }
   ],
-  "last_updated": "2026-12-16T23:02:58.292944"
+  "last_updated": "2026-12-17T05:50:33.300373"
 }
