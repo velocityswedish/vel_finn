@@ -31505,7 +31505,28 @@
       "transliteration": "Isä säätää jotain autotallissa.",
       "category": "Family",
       "generated_at": "2026-12-17T05:50:33.300371"
+    },
+    {
+      "english": "Looks like it's going to snow.",
+      "finnish": "Taitaa tulla lunta tänään.",
+      "transliteration": "Taittaa tulla lunta tänään.",
+      "category": "Weather",
+      "generated_at": "2026-12-17T15:03:17.643348"
+    },
+    {
+      "english": "The wind is really strong today.",
+      "finnish": "Tänään tuulee tosi kovaa.",
+      "transliteration": "Tänään tuulee tosi kovaa.",
+      "category": "Weather",
+      "generated_at": "2026-12-17T15:03:17.643362"
+    },
+    {
+      "english": "I think the sky is clearing up.",
+      "finnish": "Luulen, että pilvet alkaa hälvetä.",
+      "transliteration": "Luulen, että pilvet alkaa hälvetä.",
+      "category": "Weather",
+      "generated_at": "2026-12-17T15:03:17.643364"
     }
   ],
-  "last_updated": "2026-12-17T05:50:33.300373"
+  "last_updated": "2026-12-17T15:03:17.643366"
 }

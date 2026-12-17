@@ -2,7 +2,6 @@
   "date": null,
   "last_3_days": [],
   "recent_categories": [
-    "Purpose",
     "Emotions",
     "Restaurant",
     "Greetings",
@@ -26,7 +25,8 @@
     "Hope",
     "Strength",
     "Food",
-    "Family"
+    "Family",
+    "Weather"
   ],
-  "last_updated": "2026-12-17T05:50:22.911183"
+  "last_updated": "2026-12-17T15:03:11.238972"
 }
