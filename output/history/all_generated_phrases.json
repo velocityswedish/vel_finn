@@ -31589,7 +31589,28 @@
       "transliteration": "Peitä katse, rentouta kasvot.",
       "category": "Mindfulness",
       "generated_at": "2026-12-18T14:58:51.017820"
+    },
+    {
+      "english": "I smile, and the day softens.",
+      "finnish": "Hymyilen, ja päivä pehmenee.",
+      "transliteration": "Hy-mm-ee-len, ja päi-vä peu-me-ne-ee.",
+      "category": "Happiness",
+      "generated_at": "2026-12-18T20:31:48.675096"
+    },
+    {
+      "english": "I take a slow breath, then relax.",
+      "finnish": "Hengitän hitaasti, ja rentoudun.",
+      "transliteration": "Hen-gii-tän hi-taas-ti, ja ren-tou-du-n.",
+      "category": "Happiness",
+      "generated_at": "2026-12-18T20:31:48.675110"
+    },
+    {
+      "english": "I notice light, and I feel better.",
+      "finnish": "Huomaan valon, ja olo helpottaa.",
+      "transliteration": "Huo-maan va-lon, ja oi-lo help-pot-taa.",
+      "category": "Happiness",
+      "generated_at": "2026-12-18T20:31:48.675111"
     }
   ],
-  "last_updated": "2026-12-18T14:58:51.017822"
+  "last_updated": "2026-12-18T20:31:48.675113"
 }
