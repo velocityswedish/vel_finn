@@ -31631,7 +31631,28 @@
       "transliteration": "Tavataan pian, mä kaipaan sua.",
       "category": "Friendship",
       "generated_at": "2026-12-19T05:09:28.932484"
+    },
+    {
+      "english": "One coffee, please, to go.",
+      "finnish": "Yksi kahvi mukaan, kiitos.",
+      "transliteration": "Yksi kahvi mukaan, kiitos.",
+      "category": "Coffee Shop",
+      "generated_at": "2026-12-19T14:05:17.501834"
+    },
+    {
+      "english": "Do you have oat milk today?",
+      "finnish": "Onko teillä kauramaitoa tänään?",
+      "transliteration": "Onko teillä kauramaitoa tänään?",
+      "category": "Coffee Shop",
+      "generated_at": "2026-12-19T14:05:17.501847"
+    },
+    {
+      "english": "Could I have a cappuccino, please?",
+      "finnish": "Saisinko cappuccinon, kiitos?",
+      "transliteration": "Saisinko cappuccinon, kiitos?",
+      "category": "Coffee Shop",
+      "generated_at": "2026-12-19T14:05:17.501848"
     }
   ],
-  "last_updated": "2026-12-19T05:09:28.932486"
+  "last_updated": "2026-12-19T14:05:17.501850"
 }
