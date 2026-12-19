@@ -31652,7 +31652,28 @@
       "transliteration": "Saisinko cappuccinon, kiitos?",
       "category": "Coffee Shop",
       "generated_at": "2026-12-19T14:05:17.501848"
+    },
+    {
+      "english": "A table by the window, please.",
+      "finnish": "Haluaisimme pöydän ikkunan vierestä.",
+      "transliteration": "Haluaisimme pöydän ikkunan vierestä",
+      "category": "Restaurant",
+      "generated_at": "2026-12-19T19:49:40.325501"
+    },
+    {
+      "english": "Are reservations required on weekends?",
+      "finnish": "Tarvitaanko varaus viikonloppuisin?",
+      "transliteration": "Tarvitaanko varaus viikonloppuisin",
+      "category": "Restaurant",
+      "generated_at": "2026-12-19T19:49:40.325513"
+    },
+    {
+      "english": "Can we get water, please?",
+      "finnish": "Saako vettä, kiitos?",
+      "transliteration": "Saa ko vettä, kiitos",
+      "category": "Restaurant",
+      "generated_at": "2026-12-19T19:49:40.325514"
     }
   ],
-  "last_updated": "2026-12-19T14:05:17.501850"
+  "last_updated": "2026-12-19T19:49:40.325516"
 }
