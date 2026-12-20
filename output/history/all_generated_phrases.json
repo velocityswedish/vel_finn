@@ -31673,7 +31673,28 @@
       "transliteration": "Saa ko vettä, kiitos",
       "category": "Restaurant",
       "generated_at": "2026-12-19T19:49:40.325514"
+    },
+    {
+      "english": "You did it, keep going.",
+      "finnish": "Teit sen, jatka vain.",
+      "transliteration": "Teit sen, jatka vain.",
+      "category": "Success",
+      "generated_at": "2026-12-20T04:58:09.534576"
+    },
+    {
+      "english": "Great, take a short break now.",
+      "finnish": "Hyvä, pidä nyt lyhyt tauko.",
+      "transliteration": "Hyvä, pidä nyt lyhyt tauko.",
+      "category": "Success",
+      "generated_at": "2026-12-20T04:58:09.534595"
+    },
+    {
+      "english": "I’m proud of you, really.",
+      "finnish": "Olen sinusta tosi ylpeä.",
+      "transliteration": "Olen sinusta tosi ylpeä.",
+      "category": "Success",
+      "generated_at": "2026-12-20T04:58:09.534597"
     }
   ],
-  "last_updated": "2026-12-19T19:49:40.325516"
+  "last_updated": "2026-12-20T04:58:09.534599"
 }
