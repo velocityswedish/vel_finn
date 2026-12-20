@@ -31694,7 +31694,28 @@
       "transliteration": "Olen sinusta tosi ylpeä.",
       "category": "Success",
       "generated_at": "2026-12-20T04:58:09.534597"
+    },
+    {
+      "english": "You’re doing great, keep it up.",
+      "finnish": "Hyvin menee, jatka samaan malliin.",
+      "transliteration": "Hyvin menee, jatka samaan malliin.",
+      "category": "Compliments",
+      "generated_at": "2026-12-20T14:26:56.119195"
+    },
+    {
+      "english": "I really like how you explain things.",
+      "finnish": "Mä tykkään siitä, miten selität.",
+      "transliteration": "Mä tykkään siitä, miten selität.",
+      "category": "Compliments",
+      "generated_at": "2026-12-20T14:26:56.119207"
+    },
+    {
+      "english": "Your Finnish feels confident today.",
+      "finnish": "Sun suomi kuulostaa tänään varmalta.",
+      "transliteration": "Sun suomi kuulostaa tänään varmalta.",
+      "category": "Compliments",
+      "generated_at": "2026-12-20T14:26:56.119209"
     }
   ],
-  "last_updated": "2026-12-20T04:58:09.534599"
+  "last_updated": "2026-12-20T14:26:56.119211"
 }
