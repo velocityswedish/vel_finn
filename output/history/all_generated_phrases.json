@@ -31715,7 +31715,28 @@
       "transliteration": "Sun suomi kuulostaa tänään varmalta.",
       "category": "Compliments",
       "generated_at": "2026-12-20T14:26:56.119209"
+    },
+    {
+      "english": "Before sleep, I review one tricky word.",
+      "finnish": "Ennen unta, kertaän yhden hankalan sanan.",
+      "transliteration": "Ennen unta, kertaän yhden hankalan sanan.",
+      "category": "Purpose",
+      "generated_at": "2026-12-20T20:01:37.011310"
+    },
+    {
+      "english": "At home, I practice speaking out loud.",
+      "finnish": "Kotona harjoittelen puhumista ääneen.",
+      "transliteration": "Kotona harjoittelen puhumista ääneen.",
+      "category": "Purpose",
+      "generated_at": "2026-12-20T20:01:37.011322"
+    },
+    {
+      "english": "I choose one verb, then use it.",
+      "finnish": "Valitsen yhden verbin, ja käytän sitä.",
+      "transliteration": "Valitsen yhden verbin, ja käytän sitä.",
+      "category": "Purpose",
+      "generated_at": "2026-12-20T20:01:37.011327"
     }
   ],
-  "last_updated": "2026-12-20T14:26:56.119211"
+  "last_updated": "2026-12-20T20:01:37.011329"
 }
