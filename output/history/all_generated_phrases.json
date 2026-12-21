@@ -31736,7 +31736,28 @@
       "transliteration": "Valitsen yhden verbin, ja käytän sitä.",
       "category": "Purpose",
       "generated_at": "2026-12-20T20:01:37.011327"
+    },
+    {
+      "english": "I can handle this, even if unsure.",
+      "finnish": "Selviän tästäkin, vaikka epäilyttää.",
+      "transliteration": "Selviän tästäkin, vaikka epäilyttää.",
+      "category": "Confidence",
+      "generated_at": "2026-12-21T05:38:10.922789"
+    },
+    {
+      "english": "I’ll try again, one small step.",
+      "finnish": "Kokeilen uudelleen, pienellä askeleella.",
+      "transliteration": "Kokeilen uudelleen, pienellä askeleella.",
+      "category": "Confidence",
+      "generated_at": "2026-12-21T05:38:10.922808"
+    },
+    {
+      "english": "It’s okay to make mistakes here.",
+      "finnish": "Virheistä ei haittaa, täällä.",
+      "transliteration": "Virheistä ei haittaa, täällä.",
+      "category": "Confidence",
+      "generated_at": "2026-12-21T05:38:10.922811"
     }
   ],
-  "last_updated": "2026-12-20T20:01:37.011329"
+  "last_updated": "2026-12-21T05:38:10.922813"
 }
