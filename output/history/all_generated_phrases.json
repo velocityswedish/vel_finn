@@ -31820,7 +31820,28 @@
       "transliteration": "Vaihda yksi yksityiskohta, katso ero",
       "category": "Creativity",
       "generated_at": "2026-12-22T06:43:24.265959"
+    },
+    {
+      "english": "My stomach is acting up today.",
+      "finnish": "Mahalaukku kastelee taas tänään.",
+      "transliteration": "Mahalaukku kastel-ee taas tänään",
+      "category": "Health",
+      "generated_at": "2026-12-22T15:51:06.230284"
+    },
+    {
+      "english": "I feel a little dizzy right now.",
+      "finnish": "Tuntuu vähän pyörryttävältä.",
+      "transliteration": "Tuntuu vuhn pyörryttäväl-ta",
+      "category": "Health",
+      "generated_at": "2026-12-22T15:51:06.230302"
+    },
+    {
+      "english": "I’m running a mild fever.",
+      "finnish": "Mulla on lievää kuumetta.",
+      "transliteration": "Mulla on lievää kuumetta",
+      "category": "Health",
+      "generated_at": "2026-12-22T15:51:06.230304"
     }
   ],
-  "last_updated": "2026-12-22T06:43:24.265961"
+  "last_updated": "2026-12-22T15:51:06.230306"
 }
