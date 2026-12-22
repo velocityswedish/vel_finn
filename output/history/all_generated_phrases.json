@@ -31841,7 +31841,28 @@
       "transliteration": "Mulla on lievää kuumetta",
       "category": "Health",
       "generated_at": "2026-12-22T15:51:06.230304"
+    },
+    {
+      "english": "Hello, do you have a moment?",
+      "finnish": "Hei, sopiiko kysyä jotain?",
+      "transliteration": "Hei, sopiiko kysyä jotain?",
+      "category": "Travel",
+      "generated_at": "2026-12-22T21:27:45.692629"
+    },
+    {
+      "english": "Can you show me the platform?",
+      "finnish": "Voitko näyttää laiturin?",
+      "transliteration": "Voitko näyttää laiturin?",
+      "category": "Travel",
+      "generated_at": "2026-12-22T21:27:45.692644"
+    },
+    {
+      "english": "Where should I get off for downtown?",
+      "finnish": "Mistä jää pois keskustaan?",
+      "transliteration": "Mistä jää pois keskustaan?",
+      "category": "Travel",
+      "generated_at": "2026-12-22T21:27:45.692646"
     }
   ],
-  "last_updated": "2026-12-22T15:51:06.230306"
+  "last_updated": "2026-12-22T21:27:45.692648"
 }
