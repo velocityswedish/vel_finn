@@ -31904,7 +31904,28 @@
       "transliteration": "MOI! JAK-sat-ko JU-tel-la HET-ken?",
       "category": "Greetings",
       "generated_at": "2026-12-23T15:46:17.026034"
+    },
+    {
+      "english": "Sorry, I forgot to reply.",
+      "finnish": "Anteeksi, unohdin vastata.",
+      "transliteration": "Anteeksi, unohdin vastata.",
+      "category": "Apologizing",
+      "generated_at": "2026-12-23T21:19:52.018203"
+    },
+    {
+      "english": "Excuse me, I took your seat.",
+      "finnish": "Anteeksi, otin sinun paikan.",
+      "transliteration": "Anteeksi, otin sinun paikan.",
+      "category": "Apologizing",
+      "generated_at": "2026-12-23T21:19:52.018214"
+    },
+    {
+      "english": "Sorry about that, I was distracted.",
+      "finnish": "Anteeksi, olin vähän hajamielinen.",
+      "transliteration": "Anteeksi, olin vähän hajamielinen.",
+      "category": "Apologizing",
+      "generated_at": "2026-12-23T21:19:52.018216"
     }
   ],
-  "last_updated": "2026-12-23T15:46:17.026035"
+  "last_updated": "2026-12-23T21:19:52.018218"
 }
