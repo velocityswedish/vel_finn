@@ -31883,7 +31883,28 @@
       "transliteration": "Lo-pe-tan tais-te-lun ajat-uk-sia vas-taan",
       "category": "Inner Peace",
       "generated_at": "2026-12-23T05:59:16.293841"
+    },
+    {
+      "english": "Morning! How are you doing today?",
+      "finnish": "Huomenta! Miten menee tänään?",
+      "transliteration": "HUH-mon- tah! MI-ten me-nee TAN-ään?",
+      "category": "Greetings",
+      "generated_at": "2026-12-23T15:46:17.026019"
+    },
+    {
+      "english": "Hey, good to see you again!",
+      "finnish": "Hei, kiva nähdä sinut taas!",
+      "transliteration": "Hei, KIV-a NÄH-dä si-nut TAAS!",
+      "category": "Greetings",
+      "generated_at": "2026-12-23T15:46:17.026032"
+    },
+    {
+      "english": "Hi! Are you up for a chat?",
+      "finnish": "Moi! Jaksatko jutella hetken?",
+      "transliteration": "MOI! JAK-sat-ko JU-tel-la HET-ken?",
+      "category": "Greetings",
+      "generated_at": "2026-12-23T15:46:17.026034"
     }
   ],
-  "last_updated": "2026-12-23T05:59:16.293843"
+  "last_updated": "2026-12-23T15:46:17.026035"
 }
