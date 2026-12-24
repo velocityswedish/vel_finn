@@ -31925,7 +31925,28 @@
       "transliteration": "Anteeksi, olin vähän hajamielinen.",
       "category": "Apologizing",
       "generated_at": "2026-12-23T21:19:52.018216"
+    },
+    {
+      "english": "Hey, long time no see.",
+      "finnish": "Hei, kauan ei ole nähty.",
+      "transliteration": "Hei, kauan ei ole nähty.",
+      "category": "Small Talk",
+      "generated_at": "2026-12-24T06:01:23.384784"
+    },
+    {
+      "english": "How’s your day been so far?",
+      "finnish": "Miten sun päivä on mennyt tähän asti?",
+      "transliteration": "Miten sun päivä on mennyt tähän asti?",
+      "category": "Small Talk",
+      "generated_at": "2026-12-24T06:01:23.384802"
+    },
+    {
+      "english": "Did you get enough sleep?",
+      "finnish": "Nukutko hyvin viime yönä?",
+      "transliteration": "Nukutko hyvin viime yönä?",
+      "category": "Small Talk",
+      "generated_at": "2026-12-24T06:01:23.384803"
     }
   ],
-  "last_updated": "2026-12-23T21:19:52.018218"
+  "last_updated": "2026-12-24T06:01:23.384805"
 }
