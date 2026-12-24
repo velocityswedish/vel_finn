@@ -31967,7 +31967,28 @@
       "transliteration": "Anna heidän puhua loppuun.",
       "category": "Kindness",
       "generated_at": "2026-12-24T15:40:04.235575"
+    },
+    {
+      "english": "Can you update the schedule for me?",
+      "finnish": "Pystytkö päivittämään aikataulun mulle?",
+      "transliteration": "Pystytkö päivittämään aikataulun mulle?",
+      "category": "Work",
+      "generated_at": "2026-12-24T21:17:28.773192"
+    },
+    {
+      "english": "I’ll handle the customer email today.",
+      "finnish": "Hoidan asiakasviestin tänään.",
+      "transliteration": "Hoidan asiakasviestin tänään.",
+      "category": "Work",
+      "generated_at": "2026-12-24T21:17:28.773207"
+    },
+    {
+      "english": "Thanks, I received your message.",
+      "finnish": "Kiitos, sain viestisi.",
+      "transliteration": "Kiitos, sain viestisi.",
+      "category": "Work",
+      "generated_at": "2026-12-24T21:17:28.773209"
     }
   ],
-  "last_updated": "2026-12-24T15:40:04.235576"
+  "last_updated": "2026-12-24T21:17:28.773211"
 }
