@@ -32030,7 +32030,28 @@
       "transliteration": "Mihin meidän pitää palauttaa tehtävä?",
       "category": "School",
       "generated_at": "2026-12-25T15:41:06.068282"
+    },
+    {
+      "english": "I’ll let it go, even if it stings.",
+      "finnish": "Päästän irti, vaikka se kirpaisisi.",
+      "transliteration": "Päästän irti, vaikka se kirpaisisi.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-25T21:19:19.629817"
+    },
+    {
+      "english": "I forgive you, and move forward.",
+      "finnish": "Annan anteeksi, ja jatkan eteenpäin.",
+      "transliteration": "Annan anteeksi, ja jatkan eteenpäin.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-25T21:19:19.629827"
+    },
+    {
+      "english": "I choose peace, not revenge.",
+      "finnish": "Valitsen rauhan, en kostoa.",
+      "transliteration": "Valitsen rauhan, en kostoa.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-25T21:19:19.629829"
     }
   ],
-  "last_updated": "2026-12-25T15:41:06.068284"
+  "last_updated": "2026-12-25T21:19:19.629831"
 }
