@@ -32009,7 +32009,28 @@
       "transliteration": "Selkeytä pää, yksi asia kerrallaan.",
       "category": "Self Improvement",
       "generated_at": "2026-12-25T05:58:30.033512"
+    },
+    {
+      "english": "Hi, what time does class start?",
+      "finnish": "Hei, mihin aikaan tunti alkaa?",
+      "transliteration": "Hei, mih-in aikaan tunti alkaa?",
+      "category": "School",
+      "generated_at": "2026-12-25T15:41:06.068262"
+    },
+    {
+      "english": "Sorry, I’m late today, can I come in?",
+      "finnish": "Anteeksi, olen myöhässä, saanko tulla sisään?",
+      "transliteration": "Anteeksi, olen myöhässä, saanko tulla sisään?",
+      "category": "School",
+      "generated_at": "2026-12-25T15:41:06.068280"
+    },
+    {
+      "english": "Where do we hand in the assignment?",
+      "finnish": "Mihin meidän pitää palauttaa tehtävä?",
+      "transliteration": "Mihin meidän pitää palauttaa tehtävä?",
+      "category": "School",
+      "generated_at": "2026-12-25T15:41:06.068282"
     }
   ],
-  "last_updated": "2026-12-25T05:58:30.033514"
+  "last_updated": "2026-12-25T15:41:06.068284"
 }
