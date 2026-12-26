@@ -32093,7 +32093,28 @@
       "transliteration": "Hitaat TOIstot, vahvat LIHAKset, ei KIIReTTÄ",
       "category": "Strength",
       "generated_at": "2026-12-26T14:53:23.378694"
+    },
+    {
+      "english": "Say it out loud, one time.",
+      "finnish": "Sano se ääneen, kerran.",
+      "transliteration": "Sano se ääneen, kerran.",
+      "category": "Growth",
+      "generated_at": "2026-12-26T20:08:02.392632"
+    },
+    {
+      "english": "Please, help me, I’m learning Finnish.",
+      "finnish": "Ole hyvä, auta minua, opettelen suomea.",
+      "transliteration": "Ole hyvä, auta minua, opettelen suomea.",
+      "category": "Growth",
+      "generated_at": "2026-12-26T20:08:02.392650"
+    },
+    {
+      "english": "I get it, now I try again.",
+      "finnish": "Saan kiinni, yritän nyt uudelleen.",
+      "transliteration": "Saan kiinni, yritän nyt uudelleen.",
+      "category": "Growth",
+      "generated_at": "2026-12-26T20:08:02.392652"
     }
   ],
-  "last_updated": "2026-12-26T14:53:23.378696"
+  "last_updated": "2026-12-26T20:08:02.392654"
 }
