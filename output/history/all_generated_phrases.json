@@ -32156,7 +32156,28 @@
       "transliteration": "Mitä tahansa, yritän silti toivoa.",
       "category": "Hope",
       "generated_at": "2026-12-27T15:17:33.296077"
+    },
+    {
+      "english": "I’m coming right now.",
+      "finnish": "Tulen heti nyt.",
+      "transliteration": "Tulen heti nyt",
+      "category": "Numbers",
+      "generated_at": "2026-12-27T20:39:54.726912"
+    },
+    {
+      "english": "Where is the nearest shop?",
+      "finnish": "Missä on lähin kauppa?",
+      "transliteration": "Missä on lähin kauppa",
+      "category": "Numbers",
+      "generated_at": "2026-12-27T20:39:54.726923"
+    },
+    {
+      "english": "I need two tickets for today.",
+      "finnish": "Tarvitsen kaksi lippua tälle päivälle.",
+      "transliteration": "Tarvitsen kaksi lippua tälle päivälle",
+      "category": "Numbers",
+      "generated_at": "2026-12-27T20:39:54.726925"
     }
   ],
-  "last_updated": "2026-12-27T15:17:33.296079"
+  "last_updated": "2026-12-27T20:39:54.726927"
 }
