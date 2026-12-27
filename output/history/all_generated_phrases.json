@@ -32114,7 +32114,28 @@
       "transliteration": "Saan kiinni, yritän nyt uudelleen.",
       "category": "Growth",
       "generated_at": "2026-12-26T20:08:02.392652"
+    },
+    {
+      "english": "I keep going, vaikka tuntuu vastenmieliseltä.",
+      "finnish": "Jatkan silti, vaikka tekee mieli luovuttaa.",
+      "transliteration": "Jatkan silti, vaikka tekkee mieli luovuttaa",
+      "category": "Perseverance",
+      "generated_at": "2026-12-27T05:43:08.220403"
+    },
+    {
+      "english": "Even if I’m late, I start again.",
+      "finnish": "Vaikka oon myöhässä, aloitan silti.",
+      "transliteration": "Vaikka oon myöhässä, aloitan silti",
+      "category": "Perseverance",
+      "generated_at": "2026-12-27T05:43:08.220415"
+    },
+    {
+      "english": "I do one small thing, then another.",
+      "finnish": "Teen yhden pienen jutun, sitten toisen.",
+      "transliteration": "Teen yhden pienen jutun, sitten toisen",
+      "category": "Perseverance",
+      "generated_at": "2026-12-27T05:43:08.220417"
     }
   ],
-  "last_updated": "2026-12-26T20:08:02.392654"
+  "last_updated": "2026-12-27T05:43:08.220419"
 }
