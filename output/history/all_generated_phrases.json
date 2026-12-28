@@ -32177,7 +32177,28 @@
       "transliteration": "Tarvitsen kaksi lippua tälle päivälle",
       "category": "Numbers",
       "generated_at": "2026-12-27T20:39:54.726925"
+    },
+    {
+      "english": "I feel really good about this.",
+      "finnish": "Tuntuu tosi hyvältä.",
+      "transliteration": "Tuntuu tosi hyvältä",
+      "category": "Emotions",
+      "generated_at": "2026-12-28T06:26:07.517738"
+    },
+    {
+      "english": "I’m relieved it turned out okay.",
+      "finnish": "Onneksi kaikki meni hyvin.",
+      "transliteration": "Onneksi kaikki meni hyviin",
+      "category": "Emotions",
+      "generated_at": "2026-12-28T06:26:07.517756"
+    },
+    {
+      "english": "I’m proud of you, honestly.",
+      "finnish": "Olen ihan ylpeä sinusta.",
+      "transliteration": "Olen ihan ylppeä sinusta",
+      "category": "Emotions",
+      "generated_at": "2026-12-28T06:26:07.517757"
     }
   ],
-  "last_updated": "2026-12-27T20:39:54.726927"
+  "last_updated": "2026-12-28T06:26:07.517759"
 }
