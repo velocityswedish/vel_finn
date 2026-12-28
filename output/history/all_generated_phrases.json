@@ -32198,7 +32198,28 @@
       "transliteration": "Olen ihan ylppeä sinusta",
       "category": "Emotions",
       "generated_at": "2026-12-28T06:26:07.517757"
+    },
+    {
+      "english": "Could you call your mom, please?",
+      "finnish": "Voisitko soittaa äidille, pliis?",
+      "transliteration": "Voisitko soittaa äidille, pliis",
+      "category": "Family",
+      "generated_at": "2026-12-28T18:57:35.544673"
+    },
+    {
+      "english": "We visit grandma on her birthday.",
+      "finnish": "Käymme mummolla synttäripäivänä.",
+      "transliteration": "Käymme mummolla synttäripäivänä",
+      "category": "Family",
+      "generated_at": "2026-12-28T18:57:35.544686"
+    },
+    {
+      "english": "My brother always borrows my tools.",
+      "finnish": "Veljeni lainaa mun työkaluja aina.",
+      "transliteration": "Veljeni lainaa mun työkaluja aina",
+      "category": "Family",
+      "generated_at": "2026-12-28T18:57:35.544687"
     }
   ],
-  "last_updated": "2026-12-28T06:26:07.517759"
+  "last_updated": "2026-12-28T18:57:35.544689"
 }
