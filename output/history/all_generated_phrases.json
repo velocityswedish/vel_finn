@@ -32282,7 +32282,28 @@
       "transliteration": "Sana onni, ja kevennyn.",
       "category": "Happiness",
       "generated_at": "2026-12-29T16:30:47.609659"
+    },
+    {
+      "english": "Where is the checkout counter, please?",
+      "finnish": "Missä on kassalinja, kiitos?",
+      "transliteration": "Missa on kassa-linja, kiitos?",
+      "category": "Shopping",
+      "generated_at": "2026-12-29T22:13:38.688526"
+    },
+    {
+      "english": "Do you take card payments here?",
+      "finnish": "Otatteko korttimaksuja täällä?",
+      "transliteration": "Otatteko kortti-maksuja täällä?",
+      "category": "Shopping",
+      "generated_at": "2026-12-29T22:13:38.688540"
+    },
+    {
+      "english": "I’m just looking, thanks.",
+      "finnish": "Vain katson, kiitos.",
+      "transliteration": "Vain katsom, kiitos.",
+      "category": "Shopping",
+      "generated_at": "2026-12-29T22:13:38.688542"
     }
   ],
-  "last_updated": "2026-12-29T16:30:47.609661"
+  "last_updated": "2026-12-29T22:13:38.688543"
 }
