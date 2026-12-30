@@ -32345,7 +32345,28 @@
       "transliteration": "Kysy itseltäsi yksi juttu, sitten vastaa.",
       "category": "Success",
       "generated_at": "2026-12-30T16:01:39.245207"
+    },
+    {
+      "english": "Write a messy first draft, then tidy.",
+      "finnish": "Kirjoita sekava eka versio, sitten siisti.",
+      "transliteration": "Kirjoita sekava eka versio, sitten siisti",
+      "category": "Creativity",
+      "generated_at": "2026-12-30T22:04:08.972699"
+    },
+    {
+      "english": "Pick one detail, then build around it.",
+      "finnish": "Valitse yksi yksityiskohta, ja rakenna siihen.",
+      "transliteration": "Valitse yksi yksityiskohta, ja rakenna siihen",
+      "category": "Creativity",
+      "generated_at": "2026-12-30T22:04:08.972711"
+    },
+    {
+      "english": "Change the mood, use totally different words.",
+      "finnish": "Vaihda tunnelmaa, käytä ihan eri sanoja.",
+      "transliteration": "Vaihda tunnelmaa, käytä ihan eri sanoja",
+      "category": "Creativity",
+      "generated_at": "2026-12-30T22:04:08.972713"
     }
   ],
-  "last_updated": "2026-12-30T16:01:39.245209"
+  "last_updated": "2026-12-30T22:04:08.972715"
 }
