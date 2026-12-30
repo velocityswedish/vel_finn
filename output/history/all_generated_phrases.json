@@ -32324,7 +32324,28 @@
       "transliteration": "Sano se selvästi, vain kerran.",
       "category": "Wisdom",
       "generated_at": "2026-12-30T06:20:50.997202"
+    },
+    {
+      "english": "Take it easy, you’ll get it.",
+      "finnish": "Ota rennosti, kyllä se selviää.",
+      "transliteration": "Ota rennosti, kyllä se selviää.",
+      "category": "Success",
+      "generated_at": "2026-12-30T16:01:39.245190"
+    },
+    {
+      "english": "Listen once, then try to repeat.",
+      "finnish": "Kuuntele kerran, sitten yritä toistaa.",
+      "transliteration": "Kuuntele kerran, sitten yritä toistaa.",
+      "category": "Success",
+      "generated_at": "2026-12-30T16:01:39.245203"
+    },
+    {
+      "english": "Ask yourself one question, then answer.",
+      "finnish": "Kysy itseltäsi yksi juttu, sitten vastaa.",
+      "transliteration": "Kysy itseltäsi yksi juttu, sitten vastaa.",
+      "category": "Success",
+      "generated_at": "2026-12-30T16:01:39.245207"
     }
   ],
-  "last_updated": "2026-12-30T06:20:50.997205"
+  "last_updated": "2026-12-30T16:01:39.245209"
 }
