@@ -32408,7 +32408,28 @@
       "transliteration": "Tämä ei tapahdu heti, jaksa.",
       "category": "Patience",
       "generated_at": "2026-12-31T16:22:12.778273"
+    },
+    {
+      "english": "I’ll grab a coffee, you want one?",
+      "finnish": "Haen kahvin, haluatko sinäkin?",
+      "transliteration": "Haen kahvin, haluatko sinäkin?",
+      "category": "Food",
+      "generated_at": "2026-12-31T21:53:10.606577"
+    },
+    {
+      "english": "Could we get something to drink?",
+      "finnish": "Saako meille juotavaa?",
+      "transliteration": "Saako meille juotavaa?",
+      "category": "Food",
+      "generated_at": "2026-12-31T21:53:10.606591"
+    },
+    {
+      "english": "I’m fine with whatever, just feed me.",
+      "finnish": "Sopiihan mikä vaan, kunhan syötetään.",
+      "transliteration": "Sopiihan mikä vaan, kunhan syötetään.",
+      "category": "Food",
+      "generated_at": "2026-12-31T21:53:10.606592"
     }
   ],
-  "last_updated": "2026-12-31T16:22:12.778274"
+  "last_updated": "2026-12-31T21:53:10.606594"
 }
