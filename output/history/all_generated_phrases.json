@@ -32387,7 +32387,28 @@
       "transliteration": "Rentouta kasvoja, pehmennä katsetta.",
       "category": "Balance",
       "generated_at": "2026-12-31T06:17:27.653435"
+    },
+    {
+      "english": "Take it slow, give it breathing room.",
+      "finnish": "Ota rauhassa, anna tilaa.",
+      "transliteration": "Ota rauhassa, anna tilaa.",
+      "category": "Patience",
+      "generated_at": "2026-12-31T16:22:12.778258"
+    },
+    {
+      "english": "Just wait a bit, you’ll see.",
+      "finnish": "Odota hetki, niin näet.",
+      "transliteration": "Odota hetki, niin näet.",
+      "category": "Patience",
+      "generated_at": "2026-12-31T16:22:12.778271"
+    },
+    {
+      "english": "Nothing happens fast, keep going.",
+      "finnish": "Tämä ei tapahdu heti, jaksa.",
+      "transliteration": "Tämä ei tapahdu heti, jaksa.",
+      "category": "Patience",
+      "generated_at": "2026-12-31T16:22:12.778273"
     }
   ],
-  "last_updated": "2026-12-31T06:17:27.653437"
+  "last_updated": "2026-12-31T16:22:12.778274"
 }
