@@ -32429,7 +32429,28 @@
       "transliteration": "Sopiihan mikä vaan, kunhan syötetään.",
       "category": "Food",
       "generated_at": "2026-12-31T21:53:10.606592"
+    },
+    {
+      "english": "I can do this, I’m ready.",
+      "finnish": "Pystyn tähän, oon valmis.",
+      "transliteration": "Pystyn tähän, oon valmis.",
+      "category": "Confidence",
+      "generated_at": "2027-01-01T06:51:17.855879"
+    },
+    {
+      "english": "It’s fine, I’ll try and learn.",
+      "finnish": "Ei hätää, yritän ja opin.",
+      "transliteration": "Ei hätää, yritän ja opin.",
+      "category": "Confidence",
+      "generated_at": "2027-01-01T06:51:17.855892"
+    },
+    {
+      "english": "Breathing helps, I stay calm.",
+      "finnish": "Hengitys auttaa, pysyn rauhassa.",
+      "transliteration": "Hengitys auttaa, pysyn rauhassa.",
+      "category": "Confidence",
+      "generated_at": "2027-01-01T06:51:17.855894"
     }
   ],
-  "last_updated": "2026-12-31T21:53:10.606594"
+  "last_updated": "2027-01-01T06:51:17.855895"
 }
