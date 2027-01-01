@@ -32471,7 +32471,28 @@
       "transliteration": "Luulen, että on kuusi vaille kuusi.",
       "category": "Time",
       "generated_at": "2027-01-01T16:37:46.306694"
+    },
+    {
+      "english": "Good to see you here, by the way.",
+      "finnish": "Hyvä nähdä sinua täällä, muuten.",
+      "transliteration": "Hyvä nähdä sinua täällä, muuten.",
+      "category": "Small Talk",
+      "generated_at": "2027-01-01T22:15:19.669393"
+    },
+    {
+      "english": "How are things going at your place?",
+      "finnish": "Miten teillä sujuu arki kotona?",
+      "transliteration": "Miten teillä sujuu arki kotona?",
+      "category": "Small Talk",
+      "generated_at": "2027-01-01T22:15:19.669407"
+    },
+    {
+      "english": "What did you do today, then?",
+      "finnish": "Mitä teit tänään, sitten?",
+      "transliteration": "Mitä teit tänään, sitten?",
+      "category": "Small Talk",
+      "generated_at": "2027-01-01T22:15:19.669409"
     }
   ],
-  "last_updated": "2027-01-01T16:37:46.306697"
+  "last_updated": "2027-01-01T22:15:19.669411"
 }
