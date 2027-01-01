@@ -32450,7 +32450,28 @@
       "transliteration": "Hengitys auttaa, pysyn rauhassa.",
       "category": "Confidence",
       "generated_at": "2027-01-01T06:51:17.855894"
+    },
+    {
+      "english": "Do you know what time it is?",
+      "finnish": "Tiedätkö, mihin aikaan nyt mennään?",
+      "transliteration": "Tiedätkö, mihin aikaan nyt mennään?",
+      "category": "Time",
+      "generated_at": "2027-01-01T16:37:46.306680"
+    },
+    {
+      "english": "It’s already almost nine.",
+      "finnish": "On jo melkein yhdeksän.",
+      "transliteration": "On jo melkein yhdeksän.",
+      "category": "Time",
+      "generated_at": "2027-01-01T16:37:46.306692"
+    },
+    {
+      "english": "It’s ten to six, I think.",
+      "finnish": "Luulen, että on kuusi vaille kuusi.",
+      "transliteration": "Luulen, että on kuusi vaille kuusi.",
+      "category": "Time",
+      "generated_at": "2027-01-01T16:37:46.306694"
     }
   ],
-  "last_updated": "2027-01-01T06:51:17.855895"
+  "last_updated": "2027-01-01T16:37:46.306697"
 }
